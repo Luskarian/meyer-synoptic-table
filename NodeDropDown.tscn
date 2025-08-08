@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyya4f8cecjo1"]
+
+[ext_resource type="Script" uid="uid://de1cd504ypp4b" path="res://NodeDropDown.gd" id="1_336wu"]
+
+[node name="OptionButton" type="OptionButton"]
+top_level = true
+custom_minimum_size = Vector2(300, 0)
+offset_right = 32.0
+offset_bottom = 20.0
+allow_reselect = true
+script = ExtResource("1_336wu")
+
+[connection signal="item_selected" from="." to="." method="_on_item_selected"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
